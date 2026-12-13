@@ -89,3 +89,12 @@ npm run demo
 La CI exécute ces vérifications sous Node.js 22 et 24.
 
 Projet indépendant, sans affiliation avec TypeSafe AI, data.gouv.fr ni l’administration française. Consultez la [documentation de l’API Jev](https://docs.typesafe.ai/api) et les [limites du modèle](https://docs.typesafe.ai/model-jaggedness/jev-1.13).
+
+
+## Mise à jour / Update / Actualización
+
+Une description blanche ou un objet transmis comme texte est rejeté avant classification.
+
+Require nonblank source text for schema drift classification.
+
+Requerir texto de origen no vacío para clasificar la deriva de esquema.
