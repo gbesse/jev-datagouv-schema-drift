@@ -16,6 +16,9 @@ const CRITERIA = Object.freeze({
 });
 export function datasetSnapshot(input) {
   if (!input?.id || !input?.text || !input?.source?.url || !input?.source?.date) throw new TypeError("Le dossier exige id, text, source.url et source.date");
+  if (typeof input.text !== "string" || !input.text.trim()) {
+    throw new TypeError("Texte de dossier requis / Dossier text required / Se requiere texto del expediente");
+  }
   const date = new Date(input.source.date);
   if (Number.isNaN(date.valueOf())) throw new TypeError("source.date doit être une date ISO valide");
   return { ...input, id: String(input.id), text: String(input.text).trim(), source: { url: String(input.source.url), date: date.toISOString() } };
